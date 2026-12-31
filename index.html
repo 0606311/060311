@@ -55,16 +55,16 @@ const W=400,H=640,LINE=110,G=1900,ITER=8,DT=1/120;
 /* imgSrc 可填图片网址（选填，留空则自动绘制奶娃） */
 /* voiceSrc 可填真实奶娃笑声mp3网址（选填，留空则用内置合成笑声） */
 const BABIES=[
-  {r:11, name:'小奶娃', c1:'#fff0f5', c2:'#ffc2d6', accent:'#ff8fab', hat:'sprout', laughWord:'嘻嘻~', imgSrc:'assets/1.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:15, name:'奶嘴娃', c1:'#fff3e6', c2:'#ffd0a6', accent:'#ff922b', hat:'bow',    laughWord:'咯咯~',imgSrc:'assets/2.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:20, name:'小黄帽', c1:'#fff9db', c2:'#ffe066', accent:'#f59f00', hat:'cap',    laughWord:'嘿嘿~',imgSrc:'assets/3.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:26, name:'兔耳娃', c1:'#f8f0ff', c2:'#d0bfff', accent:'#845ef7', hat:'bunny',  laughWord:'咯咯咯~',imgSrc:'assets/4.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:33, name:'小熊娃', c1:'#fff4e6', c2:'#ffc078', accent:'#d9480f', hat:'bear',   laughWord:'哈哈~',imgSrc:'assets/5.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:41, name:'围兜娃', c1:'#e7f5ff', c2:'#a5d8ff', accent:'#1c7ed6', hat:'bib',    laughWord:'哇哈哈~',imgSrc:'assets/6.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:50, name:'星星娃', c1:'#fff0f6', c2:'#faa2c1', accent:'#c2255c', hat:'star',   laughWord:'嘻嘻嘻~',imgSrc:'assets/7.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:61, name:'小皇冠', c1:'#fff9db', c2:'#ffec99', accent:'#e67700', hat:'crown',  laughWord:'哇咔咔~',imgSrc:'assets/8.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:74, name:'天使娃', c1:'#f3f0ff', c2:'#d0bfff', accent:'#6741d9', hat:'halo',   laughWord:'咯咯哒~',imgSrc:'assets/9.png', voiceSrc:'assets/laugh1.mp3'},
-  {r:88, name:'彩虹王', c1:'#ffdeeb', c2:'#ffa8a8', accent:'#e03131', hat:'rainbow',laughWord:'奶娃大笑！',imgSrc:'assets/10.png', voiceSrc:'assets/laugh1.mp3'}
+  {r:11, name:'小奶娃', c1:'#fff0f5', c2:'#ffc2d6', accent:'#ff8fab', hat:'sprout', laughWord:'嘻嘻~', imgSrc:'assets/1.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:15, name:'奶嘴娃', c1:'#fff3e6', c2:'#ffd0a6', accent:'#ff922b', hat:'bow',    laughWord:'咯咯~',imgSrc:'assets/2.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:20, name:'小黄帽', c1:'#fff9db', c2:'#ffe066', accent:'#f59f00', hat:'cap',    laughWord:'嘿嘿~',imgSrc:'assets/3.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:26, name:'兔耳娃', c1:'#f8f0ff', c2:'#d0bfff', accent:'#845ef7', hat:'bunny',  laughWord:'咯咯咯~',imgSrc:'assets/4.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:33, name:'小熊娃', c1:'#fff4e6', c2:'#ffc078', accent:'#d9480f', hat:'bear',   laughWord:'哈哈~',imgSrc:'assets/5.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:41, name:'围兜娃', c1:'#e7f5ff', c2:'#a5d8ff', accent:'#1c7ed6', hat:'bib',    laughWord:'哇哈哈~',imgSrc:'assets/6.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:50, name:'星星娃', c1:'#fff0f6', c2:'#faa2c1', accent:'#c2255c', hat:'star',   laughWord:'嘻嘻嘻~',imgSrc:'assets/7.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:61, name:'小皇冠', c1:'#fff9db', c2:'#ffec99', accent:'#e67700', hat:'crown',  laughWord:'哇咔咔~',imgSrc:'assets/8.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:74, name:'天使娃', c1:'#f3f0ff', c2:'#d0bfff', accent:'#6741d9', hat:'halo',   laughWord:'咯咯哒~',imgSrc:'assets/9.png', voiceSrc:'assets/laugh1.MP3'},
+  {r:88, name:'彩虹王', c1:'#ffdeeb', c2:'#ffa8a8', accent:'#e03131', hat:'rainbow',laughWord:'奶娃大笑！',imgSrc:'assets/10.png', voiceSrc:'assets/laugh1.MP3'}
 ];
 
 const cv=document.getElementById('game'),ctx=cv.getContext('2d');
